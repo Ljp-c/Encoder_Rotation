@@ -7,9 +7,7 @@
                 "d:\\stm32\\旋转编码器控制舵机\\user",
                 "d:\\stm32\\旋转编码器控制舵机\\library",
                 "d:\\stm32\\旋转编码器控制舵机\\system",
-                "d:\\stm32\\旋转编码器控制舵机\\hardware",
-                "C:\\Keil_v5\\ARM\\ARMCC\\include",
-                "C:\\Keil_v5\\ARM\\ARMCC\\include\\rw"
+                "d:\\stm32\\旋转编码器控制舵机\\hardware"
             ],
             "defines": [
                 "USE_STDPERIPH_DRIVER",
